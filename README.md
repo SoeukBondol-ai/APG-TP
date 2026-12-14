@@ -1,6 +1,17 @@
 # APG-TP
 This Project really focus on the TP with bunch of file resource , assignment and others 
 
+## Khmer Text-to-Speech: Spark-TTS 0.5B fine-tune
+
+- **Model on Hugging Face:** https://huggingface.co/mondolreal/khmer-sparktts-0.5b
+- **Training notebook (Kaggle):** [khmer-finetune-btw.ipynb](khmer-finetune-btw.ipynb)
+- **Data:** OpenSLR SLR42 Khmer speech, 2,906 clips from 16 speakers (about 4 hours)
+
+Demo: the web app typing ធ្វើមិច ចេះសរសេរ កូដ​ដូច ឆាយធាន and speaking it with the fine-tuned model.
+Click the preview to watch the video with sound.
+
+[![Khmer TTS demo](assets/khmer-tts-demo.gif)](assets/khmer-tts-demo.mp4)
+
 ## LLM Performance Evaluation — Course Summary
 
 Advanced Programming for Data Science | Institute of Technology of Cambodia
